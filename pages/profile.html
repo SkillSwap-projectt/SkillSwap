@@ -1,75 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>User Profile - SkillSwap</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Skills offered, skills wanted and reviews for a SkillSwap student.">
+  <meta name="keywords" content="SkillSwap, skill exchange, students, peer learning">
+  <meta name="author" content="SkillSwap Group 8">
+  <title>Profile - SkillSwap</title>
 </head>
 <body>
-    <header>
-        <nav>
-            <h2>SkillSwap</h2>
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="browse.html">Browse Skills</a></li>
-                <li><a href="dashboard.html">Dashboard</a></li>
-                <li><a href="profile.html">Profile</a></li>
-                <li><a href="post-skill.html">Post a Skill</a></li>
-                <li><a href="about.html">About</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header>
+    <h1>SkillSwap</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="browse.html">Browse Skills</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="post-skill.html">Post a Skill</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <main>
-        <!-- 1. Profile Header Section -->
-        <section class="profile-header">
-            <h1>Alex Johnson</h1>
-            <p class="bio">Computer Science major passionate about C++ and web development. Always looking to trade coding help for language exchange!</p>
-            <div class="rating">
-                <span>Rating: ★★★★☆ (4.8 / 5.0)</span>
-            </div>
-        </section>
+  <main>
+    <section>
+      <h2>Alex Johnson</h2>
+      <p>Computer Science major passionate about C++ and web development. Always looking to trade coding help for language exchange!</p>
+      <p>Rating: <meter value="4.8" min="0" max="5">4.8 / 5</meter>
+         <span aria-hidden="true">★★★★☆</span> 4.8 / 5.0</p>
+      <p><a href="browse.html">Request a swap</a></p>
+    </section>
 
-        <!-- 2. Skills I Can Teach -->
-        <section class="skills-offered">
-            <h2>Skills I Can Teach</h2>
-            <ul>
-                <li>C++ Fundamentals & Pointers</li>
-                <li>HTML5 & CSS Layouts</li>
-                <li>Basic Computer Networking</li>
-            </ul>
-        </section>
+    <hr>
 
-        <!-- 3. Skills I Want to Learn -->
-        <section class="skills-wanted">
-            <h2>Skills I Want to Learn</h2>
-            <ul>
-                <li>UI/UX Design in Figma</li>
-                <li>Conversational Spanish</li>
-                <li>Digital Photography Basics</li>
-            </ul>
-        </section>
+    <section>
+      <h3>Skills I can teach</h3>
+      <ul>
+        <li>C++ Fundamentals &amp; Pointers</li>
+        <li>HTML5 &amp; CSS Layouts</li>
+        <li>Basic Computer Networking</li>
+      </ul>
+    </section>
 
-        <!-- 4. Peer Feedback & Reviews Section -->
-        <section class="reviews">
-            <h2>Peer Reviews & Feedback</h2>
+    <section>
+      <h3>Skills I want to learn</h3>
+      <ul>
+        <li>UI/UX Design in Figma</li>
+        <li>Conversational Spanish</li>
+        <li>Digital Photography Basics</li>
+      </ul>
+    </section>
 
-            <article class="review-card">
-                <h3>Great tutor for C++!</h3>
-                <p class="reviewer">Reviewed by <strong>Maya P.</strong> - Rating: ★★★★★</p>
-                <p class="comment">Alex helped me understand pointers and memory allocation in under an hour. Super patient and helpful!</p>
-            </article>
+    <section>
+      <h3>Availability</h3>
+      <dl>
+        <dt>Days</dt>
+        <dd>Monday, Wednesday, Saturday</dd>
+        <dt>Time</dt>
+        <dd>After 4:00 PM</dd>
+        <dt>Where</dt>
+        <dd>Campus library or online</dd>
+      </dl>
+    </section>
 
-            <article class="review-card">
-                <h3>Solid networking overview</h3>
-                <p class="reviewer">Reviewed by <strong>Jordan K.</strong> - Rating: ★★★★☆</p>
-                <p class="comment">Clear explanation of basic subnetting concepts. Would swap skills with Alex again.</p>
-            </article>
-        </section>
-    </main>
+    <hr>
 
-    <footer>
-        <p>&copy; 2026 SkillSwap Team. Built for student collaboration.</p>
-    </footer>
+    <section>
+      <h3>Peer reviews &amp; feedback</h3>
+      <article>
+        <h4>Great tutor for C++!</h4>
+        <blockquote>Alex helped me understand pointers and memory allocation in under an hour. Super patient and helpful!</blockquote>
+        <p>Reviewed by <cite>Maya P.</cite> &ndash; 5 out of 5</p>
+      </article>
+      <article>
+        <h4>Solid networking overview</h4>
+        <blockquote>Clear explanation of basic subnetting concepts. Would swap skills with Alex again.</blockquote>
+        <p>Reviewed by <cite>Jordan K.</cite> &ndash; 4 out of 5</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 SkillSwap &middot; Group 8 &middot; Built for student collaboration.</p>
+  </footer>
 </body>
 </html>

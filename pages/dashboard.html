@@ -1,89 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dashboard - SkillSwap</title>
-  </head>
-  <body>
-    <header>
-      <h1>Student Dashboard</h1>
-      <nav>
-        <a href="index.html">Home</a> |
-        <a href="pages/browse.html">Browse Skills</a> |
-        <a href="pages/dashboard.html">Dashboard</a> |
-        <a href="pages/profile.html">Profile</a> |
-        <a href="pages/post-skill.html">Post a Skill</a> |
-        <a href="pages/about.html">About</a>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Track your active skill swaps and pending requests.">
+  <meta name="keywords" content="SkillSwap, skill exchange, students, peer learning">
+  <meta name="author" content="SkillSwap Group 8">
+  <title>Dashboard - SkillSwap</title>
+</head>
+<body>
+  <header>
+    <h1>SkillSwap</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="browse.html">Browse Skills</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="post-skill.html">Post a Skill</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <main>
-      <aside>
-        <h3>Recommended for You</h3>
-        <ul>
-          <li>Python Programming</li>
-          <li>C++ Debugging</li>
-          <li>Graphic Design</li>
-          <li>Calculus & Linear Algebra</li>
-        </ul>
-      </aside>
+  <main>
+    <h2>Student dashboard</h2>
 
-      <section class="stats-overview">
-        <h2>Overview</h2>
-        <p>Active Swaps: <strong>2</strong></p>
-        <p>Pending Requests: <strong>1</strong></p>
-      </section>
+    <section>
+      <h3>Overview</h3>
+      <p>Active swaps: <strong>2</strong><br>
+         Pending requests: <strong>1</strong></p>
+      <p>Next session: <time datetime="2026-12-10">December 10, 2026</time></p>
+      <p>Swap progress with Mohammad: <progress value="60" max="100">60%</progress></p>
+    </section>
 
-      <section class="swap-requests">
-        <h2>Your Skill Exchanges</h2>
+    <hr>
 
-        <article>
-          <h3>Active Requests Log</h3>
-          <table border="1">
-            <thead>
-              <tr>
-                <th>Partner</th>
-                <th>Offered Skill</th>
-                <th>Requested Skill</th>
-                <th>Status</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Mohammed</td>
-                <td>HTML/CSS Basics</td>
-                <td>C++ Debugging</td>
-                <td><span>Approved</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </article>
-      </section>
+    <section>
+      <h3>Your skill exchanges</h3>
+      <table border="1" cellpadding="5">
+        <caption>Active and pending requests</caption>
+        <thead>
+          <tr><th>Partner</th><th>You offer</th><th>You get</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Mohammad</td><td>HTML/CSS Basics</td><td>Calculus &amp; Linear Algebra</td><td>Approved</td></tr>
+          <tr><td>Mekdes</td><td>Figma &amp; UI Design</td><td>C++ Fundamentals</td><td>Approved</td></tr>
+          <tr><td>Qebso</td><td>Python Basics</td><td>Spanish Conversation</td><td>Pending</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th colspan="3">Total swaps</th><td>3</td></tr>
+        </tfoot>
+      </table>
+    </section>
 
-      <section class="help-section">
-        <h2>Help & Guidelines</h2>
-        <details>
-          <summary>How do hourly exchanges work?</summary>
-          <p>
-            You teach your partner your offered skill for 1 hour, and they
-            return the favor by tutoring you in theirs!
-          </p>
-        </details>
-      </section>
+    <aside>
+      <h3>Recommended for you</h3>
+      <ul>
+        <li><a href="browse.html">Python Programming</a></li>
+        <li><a href="browse.html">C++ Debugging</a></li>
+        <li><a href="browse.html">Graphic Design</a></li>
+        <li><a href="browse.html">Calculus &amp; Linear Algebra</a></li>
+      </ul>
+    </aside>
 
-      <dialog open>
-        <h3>Welcome Back!</h3>
-        <p>You have 1 new message regarding your C++ swap.</p>
-        <form method="dialog">
-          <button>Dismiss</button>
-        </form>
-      </dialog>
-    </main>
+    <section>
+      <h3>Help &amp; guidelines</h3>
+      <details>
+        <summary>How do hourly exchanges work?</summary>
+        <p>You teach your partner your offered skill for 1 hour, and they return the favor by tutoring you in theirs.</p>
+      </details>
+      <details>
+        <summary>What does Pending mean?</summary>
+        <p>Your partner has not replied to your request yet.</p>
+      </details>
+    </section>
 
-    <footer>
-      <hr />
-      <p>&copy; 2026 SkillSwap Platform. Helping students grow together.</p>
-    </footer>
-  </body>
+    <dialog open>
+      <h3>Welcome back!</h3>
+      <p>You have 1 new message about your C++ swap.</p>
+      <form method="dialog"><button>Dismiss</button></form>
+    </dialog>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 SkillSwap &middot; Group 8 &middot; Built for student collaboration.</p>
+  </footer>
+</body>
 </html>

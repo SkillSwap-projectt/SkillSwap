@@ -1,41 +1,75 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Browse Skills - SkillSwap</title>
-  </head>
-  <body>
-    <header>
-      <h1>SkillSwap - Search & Browse</h1>
-    </header>
-    <main>
-      <section class="search-filters">
-        <h2>Find a Skill to Learn</h2>
-        <form>
-          <input
-            type="text"
-            placeholder="Search skills (e.g., Python, CSS, Math)..."
-          />
-          <select>
-            <option value="">All Categories</option>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search skills offered by students and request a swap.">
+  <meta name="keywords" content="SkillSwap, skill exchange, students, peer learning">
+  <meta name="author" content="SkillSwap Group 8">
+  <title>Browse Skills - SkillSwap</title>
+</head>
+<body>
+  <header>
+    <h1>SkillSwap</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="browse.html">Browse Skills</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="post-skill.html">Post a Skill</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Find a skill to learn</h2>
+      <form action="browse.html" method="get">
+        <label for="search">Search:</label>
+        <input type="text" id="search" name="q" placeholder="e.g. Python, CSS, Math">
+        <label for="category">Category:</label>
+        <select id="category" name="category">
+          <option value="">All categories</option>
+          <optgroup label="Technical">
             <option value="programming">Programming</option>
-            <option value="languages">Languages</option>
             <option value="design">Design</option>
-          </select>
-          <button type="submit">Search</button>
-        </form>
-      </section>
-      <section class="skill-listings">
-        <h2>Available Skill Swaps</h2>
-        <article class="skill-card">
-          <h3>C++ Fundamentals & OOP</h3>
-          <p><strong>Offered by:</strong> Mekdes</p>
-          <p>Category: Programming</p>
-          <p>Looking to learn: UI Design or Web Development</p>
-          <button type="button">Request Swap</button>
-        </article>
-      </section>
-    </main>
-  </body>
+          </optgroup>
+          <optgroup label="Academic">
+            <option value="languages">Languages</option>
+            <option value="academics">Academics</option>
+          </optgroup>
+        </select>
+        <button type="submit">Search</button>
+        <button type="reset">Clear</button>
+      </form>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Available skill swaps</h2>
+      <table border="1" cellpadding="5">
+        <caption>Skills offered by students</caption>
+        <thead>
+          <tr><th>Skill</th><th>Category</th><th>Offered by</th><th>Wants to learn</th><th>Action</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>C++ Fundamentals &amp; <abbr title="Object-Oriented Programming">OOP</abbr></td><td>Programming</td><td>Mekdes</td><td>UI design or web development</td><td><a href="dashboard.html">Request swap</a></td></tr>
+          <tr><td>Python for Beginners</td><td>Programming</td><td>Michael</td><td>Graphic design</td><td><a href="dashboard.html">Request swap</a></td></tr>
+          <tr><td>Figma &amp; UI Design</td><td>Design</td><td>Meba</td><td>C++ debugging</td><td><a href="dashboard.html">Request swap</a></td></tr>
+          <tr><td>Spanish Conversation</td><td>Languages</td><td>Qebso</td><td>Python basics</td><td><a href="dashboard.html">Request swap</a></td></tr>
+          <tr><td>Calculus &amp; Linear Algebra</td><td>Academics</td><td>Mohammad</td><td>HTML &amp; CSS</td><td><a href="dashboard.html">Request swap</a></td></tr>
+          <tr><td>Graphic Design with Canva</td><td>Design</td><td>Meseret</td><td>Public speaking</td><td><a href="dashboard.html">Request swap</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 SkillSwap &middot; Group 8 &middot; Built for student collaboration.</p>
+  </footer>
+</body>
 </html>
