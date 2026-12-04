@@ -1,34 +1,33 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Offer a skill you can teach and say what you want to learn in return."><title>Post a Skill - SkillSwap</title><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔄</text></svg>"><link rel="stylesheet" href="../css/style.css"></head><body>
-<header class="top"><nav><a class="logo" href="../index.html">Skill<span>Swap</span></a><input type="checkbox" id="m" aria-label="Menu"><label for="m" class="burger">&#9776;</label><ul>
-<li><a href="browse.html">Browse Skills</a></li>
-<li><a href="dashboard.html">Dashboard</a></li>
-<li><a href="profile.html">Profile</a></li>
-<li><a href="post-skill.html" aria-current="page">Post a Skill</a></li>
-<li><a href="about.html">About</a></li>
-</ul></nav></header>
-<main>
-<section><h1>Offer a skill</h1><p class="lead">Tell other students what you can teach and what you would like to learn in return.</p>
-<form action="dashboard.html" method="get">
-<fieldset><legend>What you can teach</legend>
-<p><label for="skill-title">Skill title</label><br><input type="text" id="skill-title" name="title" maxlength="80" placeholder="e.g. Python for Beginners" required></p>
-<p><label for="category">Category</label><br><select id="category" name="category" required>
-<option value="" disabled selected>Choose a category</option>
-<option value="programming">Programming &amp; Code</option>
-<option value="design">Design &amp; Graphics</option>
-<option value="languages">Languages</option>
-<option value="academics">Academics &amp; Math</option>
-<option value="other">Other</option></select></p>
-<p><label for="level">Your level</label><br><select id="level" name="level">
-<option>Beginner-friendly</option><option>Intermediate</option><option>Advanced</option></select></p>
-<p><label for="description">Description</label><br><textarea id="description" name="description" rows="4" cols="50" maxlength="500" placeholder="What will you cover in a session?"></textarea></p></fieldset>
+<html lang="en">
 
-<fieldset><legend>What you want in return</legend>
-<p><label for="wanted">Skill you want to learn</label><br><input type="text" id="wanted" name="wanted" maxlength="80" placeholder="e.g. UI design in Figma" required></p>
-<p><label for="format">Session format</label><br><select id="format" name="format">
-<option>On campus</option><option>Online (Discord / Zoom)</option><option>Either</option></select></p></fieldset>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post a Skill - SkillSwap</title>
+</head>
 
-<p><button type="submit">Publish skill</button> <a href="browse.html">Cancel</a></p>
-</form></section>
-</main>
-<footer><p>&copy; 2026 SkillSwap &middot; Group 8 &middot; Built for student collaboration.</p></footer></body></html>
+<body>
+    <header>
+        <h1>Offer a Skill</h1>
+    </header>
+    <main>
+        <section class="form-container">
+            <form>
+                <label for="skill-title">Skill Title:</label><br>
+                <input type="text" id="skill-title" required><br><br>
+                <label for="category">Category:</label><br>
+                <select id="category"> 
+<option value="programming">Programming & Code</option> 
+<option value="design">Design & Graphics</option> 
+<option value="academics">Academics & Math</option> 
+</select><br><br>
+                <label for="description">Skill Description:</label><br>
+                <textarea id="description" rows="4" cols="50"></textarea><br><br>
+                <button type="submit">Publish Skill</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

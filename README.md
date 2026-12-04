@@ -10,16 +10,3 @@ A peer-to-peer skill-sharing website that helps students discover skills, connec
 | **Mohammad Jemal** | 1049/17 | [@reyaz-1](https://github.com/reyaz-1) |
 | **Mekdes Tesfaye** | 0963/17 | [@mekdes842](https://github.com/mekdes842) |
 | **Meseret Tekle** | 0991/17 | [@meserettekle94-gi](https://github.com/meserettekle94-gi) |
-
-## 📁 Structure
-```
-index.html          Landing page
-404.html            Not-found page
-pages/
-  browse.html       Browse and filter skills
-  dashboard.html    Student dashboard and swap requests
-  post-skill.html   Offer a skill form
-  profile.html      Student profile
-  about.html        Mission, values, guidelines, team
-css/style.css       Shared styles
-```
