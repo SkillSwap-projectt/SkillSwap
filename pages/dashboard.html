@@ -1,8 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Track your skill swaps, pending requests and hours exchanged on SkillSwap."
+    />
+    <meta
+      name="keywords"
+      content="SkillSwap, skill exchange, students, peer learning, dashboard"
+    />
+    <meta name="author" content="SkillSwap Group 8" />
     <title>Dashboard - SkillSwap</title>
   </head>
   <body>
@@ -22,19 +31,34 @@
 
     <main>
       <aside>
-        <h3>Recommended for You</h3>
+        <h2>Recommended for You</h2>
         <ul>
-          <li>Python Programming</li>
-          <li>C++ Debugging</li>
-          <li>Graphic Design</li>
-          <li>Calculus and Linear Algebra</li>
+          <li><a href="browse.html">Python Programming</a></li>
+          <li><a href="browse.html">C++ Debugging</a></li>
+          <li><a href="browse.html">Graphic Design</a></li>
+          <li><a href="browse.html">Calculus and Linear Algebra</a></li>
         </ul>
       </aside>
 
       <section class="stats-overview">
         <h2>Overview</h2>
-        <p>Active Swaps: <strong>2</strong></p>
-        <p>Pending Requests: <strong>1</strong></p>
+        <dl>
+          <dt>Active Swaps</dt>
+          <dd><strong>2</strong></dd>
+          <dt>Pending Requests</dt>
+          <dd><strong>1</strong></dd>
+          <dt>Hours Exchanged This Month</dt>
+          <dd>
+            <progress
+              value="3"
+              max="10"
+              aria-label="Hours exchanged this month"
+            >
+              3 of 10
+            </progress>
+            3 of 10 hours
+          </dd>
+        </dl>
       </section>
 
       <section class="swap-requests">
@@ -42,20 +66,31 @@
 
         <article>
           <h3>Active Requests Log</h3>
-          <table border="1">
+          <table border="1" cellpadding="5">
+            <caption>
+              Your current and pending skill exchanges
+            </caption>
             <thead>
               <tr>
                 <th>Partner</th>
                 <th>Offered Skill</th>
                 <th>Requested Skill</th>
+                <th>Next Session</th>
                 <th>Status</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>Mohammed</td>
-                <td>HTML/CSS Basics</td>
+                <td>
+                  <abbr title="HyperText Markup Language">HTML</abbr>/<abbr
+                    title="Cascading Style Sheets"
+                    >CSS</abbr
+                  >
+                  Basics
+                </td>
                 <td>C++ Debugging</td>
+                <td><time datetime="2026-12-14">Dec 14, 2026</time></td>
                 <td><span>Approved</span></td>
               </tr>
               <tr>
@@ -77,32 +112,57 @@
               </tr>
             </tbody>
           </table>
+          <p>Want another swap? <a href="browse.html">Browse skills</a></p>
         </article>
       </section>
 
       <section class="help-section">
-        <h2>Help & Guidelines</h2>
+        <h2>Help &amp; Guidelines</h2>
         <details>
           <summary>How do hourly exchanges work?</summary>
           <p>
             You teach your partner your offered skill for 1 hour, and they
             return the favor by tutoring you in theirs!
           </p>
+          <ol>
+            <li>Agree on the two skills with your partner.</li>
+            <li>Teach your offered skill for 1 hour.</li>
+            <li>Switch roles and learn your requested skill for 1 hour.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>How do I request a swap?</summary>
+          <p>
+            Open <a href="browse.html">Browse Skills</a>, find a skill you want
+            to learn and select Request swap. Your request then appears in the
+            table above as Pending.
+          </p>
+        </details>
+        <details>
+          <summary>What does Pending mean?</summary>
+          <p>
+            Pending means your partner has not answered yet. Once they accept,
+            the status changes to <em>Approved</em> and you can schedule your
+            session.
+          </p>
         </details>
       </section>
 
-      <dialog open>
-        <h3>Welcome Back!</h3>
-        <p>You have 1 new message regarding your C++ swap.</p>
+      <dialog open aria-label="Welcome message">
+        <h2>Welcome Back!</h2>
+        <p>You have <mark>1 new message</mark> regarding your C++ swap.</p>
         <form method="dialog">
-          <button>Dismiss</button>
+          <button type="submit">Dismiss</button>
         </form>
       </dialog>
     </main>
 
     <footer>
       <hr />
-      <p>&copy; 2026 SkillSwap Platform. Helping students grow together.</p>
+      <p>
+        &copy; 2026 SkillSwap &middot; Group 8 &middot; Built for student
+        collaboration.
+      </p>
     </footer>
   </body>
 </html>
